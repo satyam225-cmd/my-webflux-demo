@@ -1,0 +1,10 @@
+#spring:
+#  application:
+#    name: my-webflux-demo
+server:
+    port: 9090
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*" # Quotes are necessary in YAML when using '*'
